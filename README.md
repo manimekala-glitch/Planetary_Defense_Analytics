@@ -1,352 +1,352 @@
-# 🌌 Planetary Defense Analytics
+🚀 Planetary Defense Analytics
 
-# 
 
-# Asteroid Classification, Diameter Prediction and Clustering using Machine Learning
 
-# 
+Asteroid Classification, Diameter Prediction and Clustering using Machine Learning
 
-# 📌 Project Overview
 
-# 
 
-# Planetary Defense Analytics is a Machine Learning project focused on analyzing asteroid data to support planetary defense research.
+📌 Project Overview
 
-# 
 
-# The project uses data analysis, machine learning algorithms, and explainable AI techniques to perform asteroid classification, diameter prediction, and clustering.
 
-# 
+Planetary Defense Analytics is a Machine Learning project focused on analyzing asteroid data to support planetary defense research.
 
-# 🎯 Project Objectives
 
-# 
 
-# \- Analyze and understand asteroid datasets.
+The project uses data analysis, machine learning algorithms and Explainable AI techniques for asteroid classification, diameter prediction and clustering.
 
-# \- Perform data cleaning and preprocessing.
 
-# \- Classify asteroids using Machine Learning.
 
-# \- Predict asteroid diameter using Regression models.
+🎯 Project Objectives
 
-# \- Identify asteroid groups using Clustering techniques.
 
-# \- Explain model predictions using SHAP.
 
-# \- Develop an interactive Streamlit dashboard.
+\- Analyze asteroid datasets.
 
-# 
+\- Perform data cleaning and preprocessing.
 
-# 📂 Project Workflow
+\- Classify asteroids using Machine Learning.
 
-# 
+\- Predict asteroid diameter using Regression.
 
-# Phase 1: Data Verification and EDA
+\- Identify asteroid groups using Clustering.
 
-# 
+\- Explain model predictions using SHAP.
 
-# \- Dataset inspection
+\- Develop an interactive Streamlit dashboard.
 
-# \- Missing value analysis
 
-# \- Duplicate detection
 
-# \- Data cleaning
+📂 Project Workflow
 
-# \- Univariate and Bivariate analysis
 
-# \- Correlation analysis
 
-# \- Data visualization
+Phase 1: Data Verification and EDA
 
-# 
 
-# Phase 2: Classification
 
-# 
+\- Dataset inspection
 
-# \- Feature selection
+\- Missing value analysis
 
-# \- Logistic Regression
+\- Duplicate detection
 
-# \- Decision Tree
+\- Data cleaning
 
-# \- Random Forest
+\- Univariate and Bivariate analysis
 
-# \- Class imbalance handling
+\- Correlation analysis
 
-# \- Model evaluation
+\- Data visualization
 
-# \- Best model selection
 
-# 
 
-# Phase 3: Regression
+Phase 2: Classification
 
-# 
 
-# \- Feature selection
 
-# \- Linear Regression
+\- Feature selection
 
-# \- Random Forest Regressor
+\- Logistic Regression
 
-# \- Gradient Boosting Regressor
+\- Decision Tree
 
-# \- Model evaluation using R², RMSE and MAE
+\- Random Forest
 
-# \- Best model selection
+\- Class imbalance handling
 
-# 
+\- Model evaluation
 
-# Phase 4: Explainable AI
+\- Best model selection
 
-# 
 
-# \- SHAP analysis for Classification
 
-# \- SHAP analysis for Regression
+Phase 3: Regression
 
-# \- Feature importance interpretation
 
-# 
 
-# Phase 5: Clustering
+\- Feature selection
 
-# 
+\- Linear Regression
 
-# \- Feature preparation
+\- Random Forest Regressor
 
-# \- K-Means clustering
+\- Gradient Boosting Regressor
 
-# \- Elbow method
+\- Model evaluation using R², RMSE and MAE
 
-# \- DBSCAN clustering
+\- Best model selection
 
-# \- Silhouette score
 
-# \- Cluster interpretation
 
-# 
+Phase 4: Explainable AI
 
-# Phase 6: Dashboard and Deployment
 
-# 
 
-# \- Streamlit application
+\- SHAP analysis for Classification
 
-# \- Model integration
+\- SHAP analysis for Regression
 
-# \- Interactive visualizations
+\- Feature importance interpretation
 
-# \- SHAP integration
 
-# 
 
-# 🛠️ Technologies Used
+Phase 5: Clustering
 
-# 
 
-# \- Python
 
-# \- Pandas
+\- Feature preparation
 
-# \- NumPy
+\- K-Means clustering
 
-# \- Matplotlib
+\- Elbow method
 
-# \- Seaborn
+\- DBSCAN clustering
 
-# \- Plotly
+\- Silhouette score
 
-# \- Scikit-learn
+\- Cluster interpretation
 
-# \- SHAP
 
-# \- Streamlit
 
-# \- Jupyter Notebook
+Phase 6: Dashboard and Deployment
 
-# \- Git and GitHub
 
-# 
 
-# 📁 Project Structure
+\- Streamlit application
 
-# 
+\- Model integration
 
-# Planetary\_Defense\_Analytics/
+\- Interactive visualizations
 
-# │
+\- SHAP integration
 
-# ├── dashboard/
 
-# │   └── app.py
 
-# │
+🛠️ Technologies Used
 
-# ├── data/
 
-# │   ├── raw/
 
-# │   └── processed/
+\- Python
 
-# │
+\- Pandas
 
-# ├── models/
+\- NumPy
 
-# │   ├── best\_classification\_model.pkl
+\- Matplotlib
 
-# │   ├── best\_regression\_model.pkl
+\- Seaborn
 
-# │   ├── clustering\_model.pkl
+\- Plotly
 
-# │   └── clustering\_scaler.pkl
+\- Scikit-learn
 
-# │
+\- SHAP
 
-# ├── notebooks/
+\- Streamlit
 
-# │   ├── 01\_Dataset\_Verification\_EDA.ipynb
+\- Jupyter Notebook
 
-# │   └── Model Analysis Notebooks
+\- Git and GitHub
 
-# │
 
-# ├── .gitignore
 
-# ├── .gitattributes
+📁 Project Structure
 
-# └── README.md
 
-# 
 
-# 📊 Model Evaluation
+Planetary\_Defense\_Analytics/
 
-# 
+│
 
-# Classification:
+├── dashboard/
 
-# 
+│   └── app.py
 
-# \- Accuracy
+│
 
-# \- Precision
+├── data/
 
-# \- Recall
+│   ├── raw/
 
-# \- F1-score
+│   └── processed/
 
-# \- Confusion Matrix
+│
 
-# 
+├── models/
 
-# Regression:
+│   ├── best\_classification\_model.pkl
 
-# 
+│   ├── best\_regression\_model.pkl
 
-# \- R² Score
+│   ├── clustering\_model.pkl
 
-# \- Root Mean Squared Error (RMSE)
+│   └── clustering\_scaler.pkl
 
-# \- Mean Absolute Error (MAE)
+│
 
-# 
+├── notebooks/
 
-# Clustering:
+│   ├── 01\_Dataset\_Verification\_EDA.ipynb
 
-# 
+│   └── Model Analysis Notebooks
 
-# \- Elbow Method
+│
 
-# \- Silhouette Score
+├── .gitignore
 
-# 
+├── .gitattributes
 
-# 🚀 Installation and Execution
+└── README.md
 
-# 
 
-# 1\. Clone the Repository
 
-# 
+📊 Model Evaluation
 
-# git clone https://github.com/manimekala-glitch/Planetary\_Defense\_Analytics.git
 
-# 
 
-# 2\. Navigate to Project Folder
+Classification:
 
-# 
 
-# cd Planetary\_Defense\_Analytics
 
-# 
+\- Accuracy
 
-# 3\. Install Required Libraries
+\- Precision
 
-# 
+\- Recall
 
-# pip install pandas numpy matplotlib seaborn plotly scikit-learn shap streamlit joblib
+\- F1-score
 
-# 
+\- Confusion Matrix
 
-# 4\. Run the Streamlit Dashboard
 
-# 
 
-# streamlit run dashboard/app.py
+Regression:
 
-# 
 
-# 📂 Dataset Information
 
-# 
+\- R² Score
 
-# The project uses asteroid data for classification, regression, and clustering analysis.
+\- Root Mean Squared Error (RMSE)
 
-# 
+\- Mean Absolute Error (MAE)
 
-# Large dataset files are excluded from GitHub due to file size limitations. Place the required dataset files in their respective local data directories before running the notebooks or dashboard.
 
-# 
 
-# 💡 Key Learning Outcomes
+Clustering:
 
-# 
 
-# \- Data preprocessing and exploratory data analysis.
 
-# \- Machine Learning classification and regression.
+\- Elbow Method
 
-# \- Unsupervised learning and clustering.
+\- Silhouette Score
 
-# \- Model evaluation and comparison.
 
-# \- Explainable AI using SHAP.
 
-# \- Interactive dashboard development using Streamlit.
+🚀 Installation and Execution
 
-# \- Version control using Git and GitHub.
 
-# 
 
-# 👩‍💻 Author
+1\. Clone the Repository
 
-# 
 
-# Manimekala
 
-# 
+git clone https://github.com/manimekala-glitch/Planetary\_Defense\_Analytics.git
 
-# GitHub: "manimekala-glitch" (https://github.com/manimekala-glitch)
 
-# 
 
-# \---
+2\. Navigate to Project Folder
 
-# 
 
-# ⭐ Thank you for visiting my Planetary Defense Analytics project!
+
+cd Planetary\_Defense\_Analytics
+
+
+
+3\. Install Required Libraries
+
+
+
+pip install pandas numpy matplotlib seaborn plotly scikit-learn shap streamlit joblib
+
+
+
+4\. Run the Streamlit Dashboard
+
+
+
+streamlit run dashboard/app.py
+
+
+
+📁 Dataset Information
+
+
+
+The project uses asteroid data for classification, regression and clustering analysis.
+
+
+
+Large dataset files are excluded from GitHub due to file size limitations. Place the required dataset files in their respective local data directories before running the notebooks or dashboard.
+
+
+
+💡 Key Learning Outcomes
+
+
+
+\- Data preprocessing and exploratory data analysis.
+
+\- Machine Learning classification and regression.
+
+\- Unsupervised learning and clustering.
+
+\- Model evaluation and comparison.
+
+\- Explainable AI using SHAP.
+
+\- Interactive dashboard development using Streamlit.
+
+\- Version control using Git and GitHub.
+
+
+
+👩‍💻 Author
+
+
+
+Manimekala
+
+
+
+GitHub: "manimekala-glitch" (https://github.com/manimekala-glitch)
+
+
+
+\---
+
+
+
+⭐ Thank you for visiting my Planetary Defense Analytics project!
 
